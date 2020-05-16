@@ -1,6 +1,7 @@
-Welcome!
+# 请看[规则](https://github.com/xiaozhu2021/javascript-tetris/wiki/%E8%A7%84%E5%88%99)
 
-# 分数榜
+
+## 分数榜
 
 | 分数榜 | 名称 | 分数 | 排 |
 | ------- | ------ | ------ | --------- |
